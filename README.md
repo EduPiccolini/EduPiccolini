@@ -13,4 +13,4 @@ gestão de SLAs, parametrização de ERP, implantação e operação assistida �
 - **Dados & Automação:** SQL (investigação e consistência de dados), Python 3 (biblioteca padrão) e GitHub Actions.
 
 ## Onde me Encontrar
-- LinkedIn: `www.linkedin.com/in/eduardo-da-silva-piccolini`
+- LinkedIn: [in/eduardo-da-silva-piccolini](https://www.linkedin.com/in/eduardo-da-silva-piccolini)
